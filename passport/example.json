@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "locale": "en",
+  "items": [
+    {
+      "id": "MF-1",
+      "version": "1",
+      "purpose": "practice",
+      "objectiveId": "doubling",
+      "source": {
+        "id": "manual-demo",
+        "version": "1",
+        "locator": "Folding-a-strip rule §1"
+      }
+    },
+    {
+      "id": "MF-2",
+      "version": "1",
+      "purpose": "practice",
+      "objectiveId": "doubling",
+      "source": {
+        "id": "manual-demo",
+        "version": "1",
+        "locator": "Folding-a-strip rule §1"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "study-1",
+      "at": "2026-11-01T11:59:00Z",
+      "objectiveId": "doubling",
+      "kind": "study"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "a-1",
+      "itemId": "MF-1",
+      "at": "2026-11-01T12:00:00Z",
+      "purpose": "practice",
+      "response": "Four layers because each fold adds one.",
+      "aid": "none",
+      "priorExposure": false
+    },
+    {
+      "id": "a-2",
+      "itemId": "MF-2",
+      "at": "2026-11-01T12:08:00Z",
+      "purpose": "practice",
+      "response": "Four layers: one, then two, then four.",
+      "aid": "none",
+      "priorExposure": false
+    }
+  ],
+  "feedback": [
+    {
+      "id": "f-1",
+      "attemptId": "a-1",
+      "revision": 1,
+      "at": "2026-11-01T12:02:00Z",
+      "outcome": "wrong",
+      "basis": {
+        "id": "manual-demo",
+        "version": "1",
+        "locator": "Folding-a-strip rule §1"
+      },
+      "action": "Draw and count after each fold."
+    },
+    {
+      "id": "f-2",
+      "attemptId": "a-2",
+      "revision": 1,
+      "at": "2026-11-01T12:09:00Z",
+      "outcome": "correct",
+      "basis": {
+        "id": "manual-demo",
+        "version": "1",
+        "locator": "Folding-a-strip rule §1"
+      },
+      "action": "Arrange a later review."
+    }
+  ],
+  "reviews": [
+    {
+      "id": "r-1",
+      "triggerFeedbackId": "f-1",
+      "targetItemId": "MF-2",
+      "scheduledAt": "2026-11-01T12:08:00Z",
+      "completedAttemptId": "a-2"
+    }
+  ]
+}

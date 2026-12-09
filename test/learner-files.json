@@ -1,0 +1,22 @@
+[
+  "README.md",
+  "README.pt-BR.md",
+  "PROTOCOL.md",
+  "EVIDENCE.md",
+  "NOTICE.md",
+  "LICENSE",
+  "CHANGELOG.md",
+  "RELEASE_NOTES.md",
+  "SECURITY.md",
+  "RELEASE_GATES.md",
+  "templates/manual.md",
+  "templates/assisted.md",
+  "examples/teaching.md",
+  "examples/learner.md",
+  "examples/alternative.md",
+  "examples/practice-key.md",
+  "examples/manual-filled.md",
+  "passport/README.md",
+  "passport/example.json",
+  "skills/binavia-learning/SKILL.md"
+]
